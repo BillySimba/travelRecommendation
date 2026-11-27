@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — TravelBloom</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar" aria-label="Main Navigation">
+    <a href="index.html" class="brand">
+      <span class="brand-mark" aria-hidden="true">&#9992;</span>
+      <span>TravelBloom</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" class="active">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main class="page-section">
+    <div class="container">
+      <h1 class="page-title">Contact Us</h1>
+
+      <div class="contact-grid">
+        <section class="info-box">
+          <h2>Get in Touch</h2>
+          <p>
+            Have a question about a destination, need tailored itinerary suggestions, or want
+            to share feedback with our travel curators? Reach out anytime using our contact
+            details or the email form.
+          </p>
+          <p><strong>Email:</strong> support@travelbloom.example.com</p>
+          <p><strong>Phone:</strong> (585) 201-2892</p>
+          <p><strong>Office Hours:</strong> Monday – Friday, 9:00 AM – 6:00 PM EST</p>
+        </section>
+
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <label for="contactName">Name</label>
+            <input type="text" id="contactName" name="name" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contactEmail">Email</label>
+            <input type="email" id="contactEmail" name="email" placeholder="Enter your email address" required />
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" rows="5" placeholder="Tell us about your ideal destination or travel question..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Submit</button>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>

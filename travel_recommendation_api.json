@@ -1,0 +1,90 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "imageUrl": "images/sydney.jpg",
+          "timeZone": "Australia/Sydney",
+          "description": "A vibrant harbor city renowned for the Sydney Opera House, Harbour Bridge, coastal walks, and world-class dining."
+        },
+        {
+          "name": "Melbourne, Australia",
+          "imageUrl": "images/melbourne.jpg",
+          "timeZone": "Australia/Melbourne",
+          "description": "A cultural capital celebrated for its historic laneways, specialty coffee culture, museums, and riverside gardens."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Tokyo, Japan",
+          "imageUrl": "images/tokyo.jpg",
+          "timeZone": "Asia/Tokyo",
+          "description": "A dynamic metropolis blending centuries-old shrines and tranquil gardens with cutting-edge architecture and cuisine."
+        },
+        {
+          "name": "Kyoto, Japan",
+          "imageUrl": "images/kyoto.jpg",
+          "timeZone": "Asia/Tokyo",
+          "description": "Japan's historic imperial capital famed for preserved wooden machiya districts, bamboo groves, and classical gardens."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Brazil",
+      "cities": [
+        {
+          "name": "Rio de Janeiro, Brazil",
+          "imageUrl": "images/rio.jpg",
+          "timeZone": "America/Sao_Paulo",
+          "description": "A coastal metropolis framed by dramatic granite peaks, sweeping beaches, and rich musical heritage."
+        },
+        {
+          "name": "Sao Paulo, Brazil",
+          "imageUrl": "images/saopaulo.jpg",
+          "timeZone": "America/Sao_Paulo",
+          "description": "South America's financial and arts hub offering acclaimed museums, diverse neighborhoods, and vibrant gastronomy."
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "id": 1,
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "images/angkor_wat.jpg",
+      "timeZone": "Asia/Phnom_Penh",
+      "description": "A monumental 12th-century UNESCO World Heritage temple complex celebrated for its intricate sandstone bas-reliefs and towering lotus-bud spires."
+    },
+    {
+      "id": 2,
+      "name": "Taj Mahal, India",
+      "imageUrl": "images/taj_mahal.jpg",
+      "timeZone": "Asia/Kolkata",
+      "description": "An iconic white-marble architectural masterpiece on the banks of the Yamuna River renowned for symmetrical gardens and inlaid stonework."
+    }
+  ],
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "images/bora_bora.jpg",
+      "timeZone": "Pacific/Tahiti",
+      "description": "A South Pacific island paradise famous for crystal-clear turquoise lagoons, vibrant coral reefs, and dramatic volcanic peaks."
+    },
+    {
+      "id": 2,
+      "name": "Copacabana Beach, Brazil",
+      "imageUrl": "images/copacabana.jpg",
+      "timeZone": "America/Sao_Paulo",
+      "description": "A four-kilometer golden crescent shoreline lined with iconic patterned promenades, ocean breezes, and lively coastal culture."
+    }
+  ]
+}

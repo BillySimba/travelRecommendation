@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelBloom — Explore Dream Destinations</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar" aria-label="Main Navigation">
+    <a href="index.html" class="brand">
+      <span class="brand-mark" aria-hidden="true">&#9992;</span>
+      <span>TravelBloom</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+
+    <div class="search-bar" role="search">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Enter a destination or keyword (beach, temple, country)"
+        aria-label="Search destinations"
+      />
+      <button type="button" id="btnSearch" class="btn btn-primary">Search</button>
+      <button type="button" id="btnClear" class="btn btn-secondary">Clear</button>
+    </div>
+  </nav>
+
+  <aside class="social-rail" aria-label="Social Media Links">
+    <a href="#twitter" title="Twitter">X</a>
+    <a href="#facebook" title="Facebook">f</a>
+    <a href="#instagram" title="Instagram">IG</a>
+    <a href="#youtube" title="YouTube">YT</a>
+  </aside>
+
+  <main class="hero">
+    <section class="hero-copy">
+      <h1>Explore Dream Destinations</h1>
+      <p>
+        Discover tailored travel recommendations across iconic beaches, historic temples,
+        and vibrant cities worldwide. Use the search bar above to explore curated destinations,
+        view vivid imagery, and check live local time before planning your next journey.
+      </p>
+      <a href="contact.html" class="hero-cta">Book Now</a>
+
+      <div class="quick-tags">
+        <span>Try searching:</span>
+        <button type="button" class="tag-btn" data-term="beach">beach</button>
+        <button type="button" class="tag-btn" data-term="temple">temple</button>
+        <button type="button" class="tag-btn" data-term="country">country</button>
+      </div>
+    </section>
+
+    <section id="resultsContainer" class="results-panel" aria-live="polite"></section>
+  </main>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>
